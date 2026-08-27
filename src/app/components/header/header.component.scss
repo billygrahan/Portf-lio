@@ -1,24 +1,33 @@
 @import "../../../css/variables.scss";
 
 .header {
-
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
 
     .logo-name-container {
         display: block;
-        float: left;
-        font-size: 1.5em;
         text-decoration: none;
-        margin-top: 10px;
         line-height: normal;
 
-        .logo-name {
-            font-family: "Agustina Regular";
-            font-weight: bold;
-            padding: 0;
-            color: $theme-blue;
+        .header-logo {
+            display: block;
+            width: 3.25rem;
+            height: auto;
+
+            polygon {
+                fill: transparent;
+                stroke: $theme-blue;
+                stroke-width: 2;
+            }
+
+            text {
+                fill: $theme-blue;
+                font-family: "Inter", "Montserrat", sans-serif;
+                font-size: 2.35rem;
+                font-weight: 500;
+                letter-spacing: -1px;
+            }
         }
     }
 }
@@ -38,7 +47,6 @@ ul.menu {
     }
 
     li {
-
         a {
             padding: 1rem;
             display: block;
@@ -55,13 +63,3 @@ ul.menu {
         }
     }
 }
-
-
-// .nav-overlay-background {
-//     position: absolute;
-//     z-index: 1;
-//     height: 100vh;
-//     width: 100vw;
-//     background-color: black;
-//     opacity: 0.5;
-// }

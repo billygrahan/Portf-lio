@@ -2,7 +2,7 @@ export interface Position {
     positionName: string,
     duration: string,
     location?: string,
-    jobType?: "Full-time" | "Part-time" | "Casual" | "Contract",
+    jobType?: "Full-time" | "Part-time" | "Casual" | "Contract" | "Contract / Voluntário",
     locationType?: "On-Site" | "Remote" | "Hybrid",
     workPoints: string[],
 }

@@ -1,17 +1,20 @@
 @import '../../../css/variables.scss';
 
 .logo_wrapper {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     height: 100vh;
-    width: 100vw;
+    width: 110vw;
+    display: flex;
     align-items: center;
     justify-content: center;
+    z-index: 10;
 }
 
 .screen {
     height: 100%;
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -29,7 +32,7 @@ body {
     background-color: $theme-blue;
     overflow: hidden;
     border-radius: 100%;
-    animation: grow 3s forwards;
+    animation: grow 4.2s forwards;
 }
 
 @keyframes grow {
@@ -49,18 +52,46 @@ body {
         border-radius: 0%;
         height: 100%;
         width: 100%;
+        opacity: 1;
     }
 
     100% {
-        transform: scale(0);
-        transform-origin: 0% 50%;
-        border-radius: 100%;
+        transform: scale(1);
+        border-radius: 0%;
+        height: 100%;
+        width: 100%;
+        opacity: 0;
     }
 }
 
 #logo {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    display: block;
+    width: min(620px, 92vw);
+    height: auto;
+}
+
+#logo svg {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+}
+
+#logo {
+    animation: logoFadeOut 0.8s ease 3.3s forwards;
+}
+
+@keyframes logoFadeOut {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1440px) {
+    #logo {
+        width: min(640px, 82vw);
+    }
 }
