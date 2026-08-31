@@ -2,12 +2,12 @@
     <img src="public/assets/images/ng-master.png" align="center" height="150"></img>
 </p>
 
-<h1 align="center"> Angular Master Portfolio 🔥 </h1> 
+<h1 align="center"> Angular Portfolio 🔥 </h1> 
 <h3 align="center"> A clean, beautiful, responsive, and 100% customizable portfolio template developed with Angular and SCSS! <h3>
 
 <p align="center"> 
     <a href="https://angular-master-portfolio.web.app/" target="_blank">
-    <img src="public/assets/images/ng-master-ss.png"></img>
+    <img src="public/assets/images/Image_Master.png"></img>
   </a>
 </p>
 
@@ -35,8 +35,8 @@ Follow the official Angular documentation to [download and install Angular](http
 ### Clone and Use
 1. Clone the repository:
    ```bash
-   git clone https://github.com/dhruvilrathod/Angular-Master-Portfolio
-   cd Angular-Master-Portfolio
+   git clone https://github.com/billygrahan/Portf-lio
+   cd Portf-lio
    ```
 
 2. Install dependencies:
