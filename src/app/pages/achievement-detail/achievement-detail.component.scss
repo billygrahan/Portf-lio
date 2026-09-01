@@ -1,0 +1,91 @@
+@import "../../../css/variables.scss";
+
+.project-detail-main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 8rem auto;
+}
+
+.project-detail-back {
+    display: inline-block;
+    color: $theme-blue;
+    font-family: "Google Sans Medium";
+    margin-bottom: 2rem;
+}
+
+.project-detail-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: center;
+}
+
+.project-detail-image img {
+    display: block;
+    width: 100%;
+    max-height: 620px;
+    object-fit: cover;
+    border-radius: 1rem;
+    box-shadow: 0 0 20px 4px #c2ebff;
+}
+
+.project-detail-copy {
+    text-align: left;
+}
+
+.project-detail-year {
+    color: $theme-secondary;
+    font-family: "Google Sans Medium";
+    font-size: 1.1rem;
+}
+
+.project-detail-copy h1 {
+    color: $theme-blue;
+    font-family: "Google Sans Medium";
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin: 1rem 0 2rem;
+}
+
+.project-detail-description {
+    color: $theme-secondary;
+    font-family: "Google Sans Regular";
+    font-size: 1.25rem;
+    line-height: 1.7;
+}
+
+.project-detail-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin: 2rem 0;
+}
+
+.project-detail-stack span {
+    border: 1px solid $theme-blue;
+    border-radius: 999px;
+    color: $theme-blue;
+    padding: .45rem .8rem;
+}
+
+.project-detail-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .project-detail-main {
+        margin: 4rem auto;
+    }
+
+    .project-detail-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .project-detail-copy h1 {
+        font-size: 2.5rem;
+    }
+}

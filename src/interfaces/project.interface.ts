@@ -1,4 +1,5 @@
 export interface Project {
+    slug?: string,
     coverImagePath: string,
     title: string,
     techStack: string[],

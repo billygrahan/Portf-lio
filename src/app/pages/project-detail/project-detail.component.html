@@ -1,0 +1,34 @@
+@if (project; as project) {
+<main class="project-detail-main">
+    <a class="project-detail-back" routerLink="/projects">&larr; Voltar para projetos</a>
+
+    <section class="project-detail-content" data-aos="fade-up">
+        <div class="project-detail-image">
+            <img [src]="project.coverImagePath" [alt]="project.title">
+        </div>
+
+        <div class="project-detail-copy">
+            <p class="project-detail-year">{{ project.year }}</p>
+            <h1>{{ project.title }}</h1>
+            <p class="project-detail-description">{{ project.description }}</p>
+
+            <div class="project-detail-stack">
+                @for (technology of project.techStack; track technology) {
+                <span>{{ technology }}</span>
+                }
+            </div>
+
+            <div class="project-detail-links">
+                @if (project.liveLink) {
+                <a [href]="project.liveLink" target="_blank" rel="noopener noreferrer" class="general-button">Ver
+                    projeto</a>
+                }
+                @if (project.githubLink) {
+                <a [href]="project.githubLink" target="_blank" rel="noopener noreferrer"
+                    class="project-detail-source">Código-fonte</a>
+                }
+            </div>
+        </div>
+    </section>
+</main>
+}

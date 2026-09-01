@@ -6,7 +6,9 @@ export enum AppRoutes {
     EXPERIENCE = "experience",
     EDUCATION = "education",
     PROJECTS = "projects",
+    PROJECT_DETAIL = "projects/:slug",
     ACHIEVEMENTS = "achievements",
+    ACHIEVEMENT_DETAIL = "achievements/:slug",
 
     // Your google form link
     CONTACT = "https://www.linkedin.com/in/billy-grahan/",

@@ -28,17 +28,17 @@ export const SocialMediaLinks: ExternalSite[] = [
 
 // Skills: Fullstack & Backend Development
 export const FullstackSkills: ExternalSite[] = [
-  { name: "C#", link: "https://learn.microsoft.com/en-us/dotnet/csharp/", simpleIconName: "C Sharp", backgroundColor: "#239120" },
-  { name: ".NET", link: "https://dotnet.microsoft.com/", simpleIconName: "dot-net", backgroundColor: "#512BD4" },
-  { name: "TypeScript", link: "https://www.typescriptlang.org/", simpleIconName: "TypeScript", backgroundColor: "#3178C6" },
+  { name: "C#", link: "https://learn.microsoft.com/en-us/dotnet/csharp/", simpleIconName: "https://cdn.simpleicons.org/csharp?logoColor=white", backgroundColor: "#239120" },
+  { name: ".NET", link: "https://dotnet.microsoft.com/", simpleIconName: "https://cdn.simpleicons.org/dotnet?logoColor=white", backgroundColor: "#512BD4" },
+  { name: "TypeScript", link: "https://www.typescriptlang.org/", simpleIconName: "https://cdn.simpleicons.org/typescript?logoColor=white", backgroundColor: "#3178C6" },
   { name: "JavaScript", link: "https://developer.mozilla.org/en-US/docs/Web/JavaScript", simpleIconName: "JavaScript", backgroundColor: "#F7DF1E" },
   { name: "NodeJS", link: "https://nodejs.org/", simpleIconName: "Node.js", backgroundColor: "#339933" },
-  { name: "NextJS", link: "https://nextjs.org/", simpleIconName: "Next.js", backgroundColor: "#000000" },
-  { name: "React", link: "https://react.dev/", simpleIconName: "React", backgroundColor: "#61DAFB" },
+  { name: "NextJS", link: "https://nextjs.org/", simpleIconName: "https://cdn.simpleicons.org/nextdotjs?logoColor=white", backgroundColor: "#000000" },
+  { name: "React", link: "https://react.dev/", simpleIconName: "https://cdn.simpleicons.org/react?logoColor=white", backgroundColor: "#61DAFB" },
   { name: "Angular", link: "https://angular.dev/", simpleIconName: "Angular", backgroundColor: "#DD0031" },
   { name: "MongoDB", link: "https://www.mongodb.com/", simpleIconName: "MongoDB", backgroundColor: "#47A248" },
-  { name: "SQL Server", link: "https://www.microsoft.com/sql-server", simpleIconName: "Microsoft SQL Server", backgroundColor: "#CC2927" },
-  { name: "MySQL", link: "https://www.mysql.com/", simpleIconName: "MySQL", backgroundColor: "#4479A1" },
+  { name: "SQL Server", link: "https://www.microsoft.com/sql-server", simpleIconName: "https://cdn.simpleicons.org/microsoftsqlserver?logoColor=white", backgroundColor: "#CC2927" },
+  { name: "MySQL", link: "https://www.mysql.com/", simpleIconName: "https://cdn.simpleicons.org/mysql?logoColor=white", backgroundColor: "#4479A1" },
   { name: "PostgreSQL", link: "https://www.postgresql.org/", simpleIconName: "PostgreSQL", backgroundColor: "#4169E1" }
 ];
 
@@ -57,9 +57,9 @@ export const FullstackSection: SkillSection = {
 // Skills: Cloud Infra-Architecture
 export const CloudSkills: ExternalSite[] = [
   { name: "AWS", link: "https://aws.amazon.com/", simpleIconName: "Amazon Web Services", backgroundColor: "#FF9900" },
-  { name: "DynamoDB", link: "https://aws.amazon.com/dynamodb/", simpleIconName: "Amazon DynamoDB", backgroundColor: "#4053D6" },
-  { name: "S3", link: "https://aws.amazon.com/s3/", simpleIconName: "Amazon S3", backgroundColor: "#569A3F" },
-  { name: "Lambda", link: "https://aws.amazon.com/lambda/", simpleIconName: "AWS Lambda", backgroundColor: "#FF9900" },
+  { name: "DynamoDB", link: "https://aws.amazon.com/dynamodb/", simpleIconName: "https://cdn.simpleicons.org/amazondynamodb?logoColor=white", backgroundColor: "#4053D6" },
+  { name: "S3", link: "https://aws.amazon.com/s3/", simpleIconName: "https://cdn.simpleicons.org/amazons3?logoColor=white", backgroundColor: "#569A3F" },
+  { name: "Lambda", link: "https://aws.amazon.com/lambda/", simpleIconName: "https://cdn.simpleicons.org/awslambda?logoColor=white", backgroundColor: "#FF9900" },
   { name: "Docker", link: "https://www.docker.com/", simpleIconName: "Docker", backgroundColor: "#2496ED" },
   { name: "Git", link: "https://git-scm.com/", simpleIconName: "Git", backgroundColor: "#F05032" }
 ];
@@ -77,9 +77,9 @@ export const CloudSection: SkillSection = {
 
 // Skills: Administration & Project Management
 export const AdminSkills: ExternalSite[] = [
-  { name: "Scrum", link: "https://www.scrum.org/", simpleIconName: "Scrum", backgroundColor: "#023047" },
-  { name: "Kanban", link: "https://www.digite.com/kanban/", simpleIconName: "Kanban", backgroundColor: "#FFB703" },
-  { name: "Office 365", link: "https://www.office.com/", simpleIconName: "Microsoft Office", backgroundColor: "#D83B01" }
+  { name: "Scrum", link: "https://www.scrum.org/", simpleIconName: "https://cdn.simpleicons.org/scrumalliance?logoColor=white", backgroundColor: "#023047" },
+  { name: "Kanban", link: "https://www.digite.com/kanban/", simpleIconName: "https://cdn.simpleicons.org/kanban?logoColor=white", backgroundColor: "#FFB703" },
+  { name: "Office 365", link: "https://www.office.com/", simpleIconName: "https://cdn.simpleicons.org/microsoftoffice?logoColor=white", backgroundColor: "#D83B01" }
 ];
 
 export const AdminSection: SkillSection = {
@@ -113,15 +113,15 @@ export const PersonalProjects: ProjectSection = {
       description: "☁️ Arquitetura de infraestrutura 100% serverless projetada para contabilizar visitas de páginas estáticas em tempo real com custo operacional mínimo. Utiliza DynamoDB com incrementos atômicos nativos para evitar condições de corrida (race conditions) e possui todo o provisionamento automatizado via Infraestrutura como Código (IaC).",
       techStack: ["AWS CDK", "TypeScript", "AWS Lambda", "Amazon DynamoDB", "Amazon S3", "Amazon API Gateway", "React 19"],
       year: 2026
-    },
-    {
-      title: "Plataforma White Label Open Banking (OSB)",
-      coverImagePath: "assets/projects/white-label-banking.png",
-      githubLink: "https://github.com/billygrahan",
-      description: "🏦 Projeto focado na construção de uma plataforma de White Label Open Banking para promover a inclusão financeira e o capital humano no Nordeste do Brasil. Atuação no desenvolvimento das APIs de retaguarda e modelagem relacional segura.",
-      techStack: [".NET", "C#", "MySQL", "SQL Server", "JWT Authentication", "Bearer Token"],
-      year: 2024
     }
+    // {
+    //   title: "Plataforma White Label Open Banking (OSB)",
+    //   coverImagePath: "assets/projects/white-label-banking.png",
+    //   githubLink: "https://github.com/billygrahan",
+    //   description: "🏦 Projeto focado na construção de uma plataforma de White Label Open Banking para promover a inclusão financeira e o capital humano no Nordeste do Brasil. Atuação no desenvolvimento das APIs de retaguarda e modelagem relacional segura.",
+    //   techStack: [".NET", "C#", "MySQL", "SQL Server", "JWT Authentication", "Bearer Token"],
+    //   year: 2024
+    // }
   ]
 };
 
@@ -256,7 +256,7 @@ export const BachelorsDegree: EducationSection = {
   duration: "2021 - 2026",
   universityName: "Universidade Federal do Ceará (UFC)",
   campusName: "Campus Russas",
-  logoImagePath: "assets/education/ufc-logo.png",
+  logoImagePath: "assets/images/Universidade-Federal-do-Ceara.webp",
   websiteLink: "https://www.ufc.br/",
   studyPoints: [
     "Sólido embasamento em teoria da computação, lógica matemática, estruturas de dados abstratas e complexidade de algoritmos.",
@@ -271,7 +271,7 @@ export const AdminDegree: EducationSection = {
   duration: "2018 - 2020",
   universityName: "EEEP Professor César Campelo",
   campusName: "César Campelo",
-  logoImagePath: "assets/education/vtec-logo.png",
+  logoImagePath: "assets/images/EEEP-Professor-César-Campelo.jpg",
   websiteLink: "#",
   studyPoints: [
     "Estudo aprofundado sobre processos organizacionais, contabilidade, gestão de recursos humanos e liderança empresarial.",

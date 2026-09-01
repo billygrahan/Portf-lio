@@ -6,6 +6,8 @@ import { ProjectsComponent } from './pages/projects/projects.component';
 import { ExperienceComponent } from './pages/experience/experience.component';
 import { EducationComponent } from './pages/education/education.component';
 import { AchievementsComponent } from './pages/achievements/achievements.component';
+import { ProjectDetailComponent } from './pages/project-detail/project-detail.component';
+import { AchievementDetailComponent } from './pages/achievement-detail/achievement-detail.component';
 
 export const routes: Routes = [
     {
@@ -32,6 +34,16 @@ export const routes: Routes = [
         path: AppRoutes.ACHIEVEMENTS,
         component: AchievementsComponent,
         title: `Achievements | Dhruvil's Portfolio`,
+    },
+    {
+        path: AppRoutes.ACHIEVEMENT_DETAIL,
+        component: AchievementDetailComponent,
+        title: `Achievement | Dhruvil's Portfolio`,
+    },
+    {
+        path: AppRoutes.PROJECT_DETAIL,
+        component: ProjectDetailComponent,
+        title: `Project | Dhruvil's Portfolio`,
     },
     {
         path: "**",

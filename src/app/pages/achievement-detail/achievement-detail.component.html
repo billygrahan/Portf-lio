@@ -1,0 +1,30 @@
+@if (achievement; as achievement) {
+<main class="project-detail-main">
+    <a class="project-detail-back" routerLink="/achievements">&larr; Voltar para conquistas</a>
+
+    <section class="project-detail-content" data-aos="fade-up">
+        <div class="project-detail-image">
+            <img [src]="achievement.coverImagePath" [alt]="achievement.title">
+        </div>
+
+        <div class="project-detail-copy">
+            <p class="project-detail-year">{{ achievement.year }}</p>
+            <h1>{{ achievement.title }}</h1>
+            <p class="project-detail-description">{{ achievement.description }}</p>
+
+            <div class="project-detail-stack">
+                @for (technology of achievement.techStack; track technology) {
+                <span>{{ technology }}</span>
+                }
+            </div>
+
+            @if (achievement.liveLink) {
+            <div class="project-detail-links">
+                <a [href]="achievement.liveLink" target="_blank" rel="noopener noreferrer" class="general-button">Ver
+                    certificação</a>
+            </div>
+            }
+        </div>
+    </section>
+</main>
+}

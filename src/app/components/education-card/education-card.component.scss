@@ -1,0 +1,27 @@
+.education-logo-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 12rem);
+    aspect-ratio: 4 / 3;
+    margin: 0 auto 1rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+.education-logo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 1rem;
+    background: transparent;
+    transition: transform 0.2s ease;
+}
+
+.education-logo-link:hover .education-logo {
+    transform: scale(1.02);
+}
