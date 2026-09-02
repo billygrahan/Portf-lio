@@ -281,7 +281,7 @@ export const AdminDegree: EducationSection = {
 
 // Global App Configuration
 export const AppConfig = {
-  loaderSplashAnimation: false,
+  loaderSplashAnimation: true,
   name: "Billy Grahan Alves Rodrigues",
   emailId: "billygrahan09@outlook.com",
   professionalTitle: "Web (.NET & Node.js) / Cloud Developer",
