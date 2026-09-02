@@ -284,7 +284,7 @@ export const AppConfig = {
   loaderSplashAnimation: false,
   name: "Billy Grahan Alves Rodrigues",
   emailId: "billygrahan09@outlook.com",
-  professionalTitle: "Web / Cloud (.NET & Node.js) Developer",
+  professionalTitle: "Web (.NET & Node.js) / Cloud Developer",
   professionalSummary: "Desenvolvedor de software com foco em back-end .NET, aplicações web modernas e arquiteturas cloud na AWS.",
   portfolioRepository: "https://github.com/billygrahan",
   socialMedia: SocialMediaLinks,

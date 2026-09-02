@@ -13,37 +13,37 @@ export const routes: Routes = [
     {
         path: AppRoutes.HOME,
         component: HomeComponent,
-        title: `Dhruvil's Portfolio`,
+        title: `Billy Grahan Portfolio`,
     },
     {
         path: AppRoutes.PROJECTS,
         component: ProjectsComponent,
-        title: `Projects | Dhruvil's Portfolio`,
+        title: `Projects | Billy Grahan Portfolio`,
     },
     {
         path: AppRoutes.EXPERIENCE,
         component: ExperienceComponent,
-        title: `Experience | Dhruvil's Portfolio`,
+        title: `Experience | Billy Grahan Portfolio`,
     },
     {
         path: AppRoutes.EDUCATION,
         component: EducationComponent,
-        title: `Education | Dhruvil's Portfolio`,
+        title: `Education | Billy Grahan Portfolio`,
     },
     {
         path: AppRoutes.ACHIEVEMENTS,
         component: AchievementsComponent,
-        title: `Achievements | Dhruvil's Portfolio`,
+        title: `Achievements | Billy Grahan Portfolio`,
     },
     {
         path: AppRoutes.ACHIEVEMENT_DETAIL,
         component: AchievementDetailComponent,
-        title: `Achievement | Dhruvil's Portfolio`,
+        title: `Achievement | Billy Grahan Portfolio`,
     },
     {
         path: AppRoutes.PROJECT_DETAIL,
         component: ProjectDetailComponent,
-        title: `Project | Dhruvil's Portfolio`,
+        title: `Project | Billy Grahan Portfolio`,
     },
     {
         path: "**",
@@ -52,6 +52,6 @@ export const routes: Routes = [
     {
         path: AppRoutes.ERROR,
         component: ErrorComponent,
-        title: `Error | Dhruvil's Portfolio`,
+        title: `Error | Billy Grahan Portfolio`,
     }
 ];
