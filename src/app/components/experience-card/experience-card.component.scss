@@ -1,2 +1,53 @@
 @import '../../../css/variables.scss';
 
+.experience-logo-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 12rem);
+    aspect-ratio: 4 / 3;
+    margin: 0 auto 1rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+.experience-logo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 1rem;
+    background: transparent;
+    transition: transform 0.2s ease;
+}
+
+.experience-logo-link:hover .experience-logo {
+    transform: scale(1.02);
+}
+
+@media (max-width: 768px) {
+    .experience-logo-link {
+        width: min(100%, 12rem);
+    }
+
+    h3 {
+        font-size: 1.125rem;
+        line-height: 1.4;
+    }
+
+    span {
+        line-height: 1.5;
+    }
+
+    p {
+        display: block;
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-top: 0.75rem;
+        padding-left: 0.75rem;
+        border-left: 2px solid $theme-secondary;
+    }
+}

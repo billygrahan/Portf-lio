@@ -28,7 +28,7 @@ export const SocialMediaLinks: ExternalSite[] = [
 
 // Skills: Fullstack & Backend Development
 export const FullstackSkills: ExternalSite[] = [
-  { name: "C#", link: "https://learn.microsoft.com/en-us/dotnet/csharp/", simpleIconName: "https://cdn.simpleicons.org/csharp?logoColor=white", backgroundColor: "#239120" },
+  { name: "C#", link: "https://learn.microsoft.com/en-us/dotnet/csharp/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/csharp.svg", backgroundColor: "#239120" },
   { name: ".NET", link: "https://dotnet.microsoft.com/", simpleIconName: "https://cdn.simpleicons.org/dotnet?logoColor=white", backgroundColor: "#512BD4" },
   { name: "TypeScript", link: "https://www.typescriptlang.org/", simpleIconName: "https://cdn.simpleicons.org/typescript?logoColor=white", backgroundColor: "#3178C6" },
   { name: "JavaScript", link: "https://developer.mozilla.org/en-US/docs/Web/JavaScript", simpleIconName: "JavaScript", backgroundColor: "#F7DF1E" },
@@ -37,14 +37,14 @@ export const FullstackSkills: ExternalSite[] = [
   { name: "React", link: "https://react.dev/", simpleIconName: "https://cdn.simpleicons.org/react?logoColor=white", backgroundColor: "#61DAFB" },
   { name: "Angular", link: "https://angular.dev/", simpleIconName: "Angular", backgroundColor: "#DD0031" },
   { name: "MongoDB", link: "https://www.mongodb.com/", simpleIconName: "MongoDB", backgroundColor: "#47A248" },
-  { name: "SQL Server", link: "https://www.microsoft.com/sql-server", simpleIconName: "https://cdn.simpleicons.org/microsoftsqlserver?logoColor=white", backgroundColor: "#CC2927" },
+  { name: "SQL Server", link: "https://www.microsoft.com/sql-server", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/microsoftsqlserver.svg", backgroundColor: "#CC2927" },
   { name: "MySQL", link: "https://www.mysql.com/", simpleIconName: "https://cdn.simpleicons.org/mysql?logoColor=white", backgroundColor: "#4479A1" },
   { name: "PostgreSQL", link: "https://www.postgresql.org/", simpleIconName: "PostgreSQL", backgroundColor: "#4169E1" }
 ];
 
 export const FullstackSection: SkillSection = {
   sectionTitle: "Fullstack & Back-End Development",
-  imagePath: "assets/svg/full-stack-development.svg",
+  imagePath: "assets/images/Fullstack.png",
   skillLinks: FullstackSkills,
   skillsList: [
     "Desenvolvimento de aplicações robustas com C# e .NET Core utilizando Clean Architecture e Domain-Driven Design (DDD).",
@@ -56,17 +56,17 @@ export const FullstackSection: SkillSection = {
 
 // Skills: Cloud Infra-Architecture
 export const CloudSkills: ExternalSite[] = [
-  { name: "AWS", link: "https://aws.amazon.com/", simpleIconName: "Amazon Web Services", backgroundColor: "#FF9900" },
-  { name: "DynamoDB", link: "https://aws.amazon.com/dynamodb/", simpleIconName: "https://cdn.simpleicons.org/amazondynamodb?logoColor=white", backgroundColor: "#4053D6" },
-  { name: "S3", link: "https://aws.amazon.com/s3/", simpleIconName: "https://cdn.simpleicons.org/amazons3?logoColor=white", backgroundColor: "#569A3F" },
-  { name: "Lambda", link: "https://aws.amazon.com/lambda/", simpleIconName: "https://cdn.simpleicons.org/awslambda?logoColor=white", backgroundColor: "#FF9900" },
+  { name: "AWS", link: "https://aws.amazon.com/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/amazonaws.svg", backgroundColor: "#FF9900" },
+  { name: "DynamoDB", link: "https://aws.amazon.com/dynamodb/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/amazondynamodb.svg", backgroundColor: "#4053D6" },
+  { name: "S3", link: "https://aws.amazon.com/s3/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/amazons3.svg", backgroundColor: "#569A3F" },
+  { name: "Lambda", link: "https://aws.amazon.com/lambda/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/awslambda.svg", backgroundColor: "#FF9900" },
   { name: "Docker", link: "https://www.docker.com/", simpleIconName: "Docker", backgroundColor: "#2496ED" },
-  { name: "Git", link: "https://git-scm.com/", simpleIconName: "Git", backgroundColor: "#F05032" }
+  { name: "Git", link: "https://git-scm.com/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/git.svg", backgroundColor: "#F05032" }
 ];
 
 export const CloudSection: SkillSection = {
   sectionTitle: "Cloud & Infrastructure",
-  imagePath: "assets/svg/cloud-infrastructure.svg",
+  imagePath: "assets/images/AWS.jpg",
   skillLinks: CloudSkills,
   skillsList: [
     "Experiência prática no desenho e implantação de arquiteturas serverless seguras de alto desempenho e baixo custo na AWS.",
@@ -78,13 +78,13 @@ export const CloudSection: SkillSection = {
 // Skills: Administration & Project Management
 export const AdminSkills: ExternalSite[] = [
   { name: "Scrum", link: "https://www.scrum.org/", simpleIconName: "https://cdn.simpleicons.org/scrumalliance?logoColor=white", backgroundColor: "#023047" },
-  { name: "Kanban", link: "https://www.digite.com/kanban/", simpleIconName: "https://cdn.simpleicons.org/kanban?logoColor=white", backgroundColor: "#FFB703" },
-  { name: "Office 365", link: "https://www.office.com/", simpleIconName: "https://cdn.simpleicons.org/microsoftoffice?logoColor=white", backgroundColor: "#D83B01" }
+  { name: "Kanban", link: "https://www.digite.com/kanban/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/trello.svg", backgroundColor: "#FFB703" },
+  { name: "Office 365", link: "https://www.office.com/", simpleIconName: "https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/microsoftoffice.svg", backgroundColor: "#D83B01" }
 ];
 
 export const AdminSection: SkillSection = {
   sectionTitle: "Gestão, Ágil & Administração",
-  imagePath: "assets/svg/digital-solutions.svg",
+  imagePath: "assets/images/Gestao.jpg",
   skillLinks: AdminSkills,
   skillsList: [
     "Aplicação prática de metodologias ágeis (Scrum e Kanban) no desenvolvimento de software e liderança técnica de times.",
@@ -100,15 +100,15 @@ export const PersonalProjects: ProjectSection = {
   entities: [
     {
       title: "E-Commerce Centro de Artesanato de Russas",
-      coverImagePath: "assets/projects/centro-artesanato.png",
-      githubLink: "https://github.com/billygrahan",
+      coverImagePath: "assets/images/Artesanato2.png",
+      githubLink: "https://centroartesanatorussas.netlify.app/",
       description: "🛍️ Plataforma completa de comércio eletrônico e painel administrativo integrado (backoffice) para impulsionar a inclusão digital e econômica de artesãos locais. Inclui processamento seguro de pagamentos com InfinitePay, otimização automática de imagens em CDN externa via API do Cloudinary e controle transacional de estoque em tempo real.",
       techStack: ["Next.js 14", "React", "TypeScript", "Node.js", "MongoDB", "Cloudinary API", "InfinitePay"],
       year: 2025
     },
     {
       title: "Contador de Acessos Serverless na AWS",
-      coverImagePath: "assets/projects/contador-acessos.png",
+      coverImagePath: "assets/images/Contador_AWS.png",
       githubLink: "https://github.com/billygrahan/Contador_Acessos_AWS",
       description: "☁️ Arquitetura de infraestrutura 100% serverless projetada para contabilizar visitas de páginas estáticas em tempo real com custo operacional mínimo. Utiliza DynamoDB com incrementos atômicos nativos para evitar condições de corrida (race conditions) e possui todo o provisionamento automatizado via Infraestrutura como Código (IaC).",
       techStack: ["AWS CDK", "TypeScript", "AWS Lambda", "Amazon DynamoDB", "Amazon S3", "Amazon API Gateway", "React 19"],
@@ -131,8 +131,8 @@ export const JobExperience: ExperienceSection = {
   experiences: [
     {
       orgName: "ED Soluções em Tecnologia da Informação",
-      orgLink: "https://github.com/billygrahan",
-      orgLogoPath: "assets/companies/ed-solucoes.png",
+      orgLink: "https://iuul.com.br/",
+      orgLogoPath: "assets/images/IUUL.png",
       positions: [
         {
           positionName: "Resident Software Engineer / Desenvolvedor Back-End .NET",
@@ -152,8 +152,8 @@ export const JobExperience: ExperienceSection = {
     },
     {
       orgName: "UFC-Russas (Ação de Extensão TOP)",
-      orgLink: "https://github.com/billygrahan",
-      orgLogoPath: "assets/companies/ufc.png",
+      orgLink: "https://russas.ufc.br/",
+      orgLogoPath: "assets/images/TOP_Logo1.png",
       positions: [
         {
           positionName: "Tech Lead & Full Stack Developer",
@@ -174,8 +174,8 @@ export const JobExperience: ExperienceSection = {
     },
     {
       orgName: "UFC-Russas (Projeto OSB)",
-      orgLink: "https://github.com/billygrahan",
-      orgLogoPath: "assets/companies/ufc.png",
+      orgLink: "https://russas.ufc.br/",
+      orgLogoPath: "assets/images/UFC_RUSSAS.png",
       positions: [
         {
           positionName: "Desenvolvedor Back-End .NET",
@@ -209,7 +209,7 @@ export const CommunityInvolvement: ProjectSection = {
     },
     {
       title: "Monitor de Projeto e Análise de Algoritmos",
-      coverImagePath: "assets/projects/monitoria.png",
+      coverImagePath: "assets/images/PAA.png",
       githubLink: "https://github.com/billygrahan",
       description: "🎓 Monitor voluntário de apoio didático acadêmico na Universidade Federal do Ceará (UFC). Apoio contínuo aos alunos da graduação na simplificação de tópicos complexos, incluindo análise assintótica, algoritmos gulosos, programação dinâmica e estruturas de dados avançadas.",
       techStack: ["Didática", "Algoritmos", "C++", "Estruturas de Dados"],
@@ -272,7 +272,7 @@ export const AdminDegree: EducationSection = {
   universityName: "EEEP Professor César Campelo",
   campusName: "César Campelo",
   logoImagePath: "assets/images/EEEP-Professor-César-Campelo.jpg",
-  websiteLink: "#",
+  websiteLink: "https://www.facebook.com/eeepccampelo/",
   studyPoints: [
     "Estudo aprofundado sobre processos organizacionais, contabilidade, gestão de recursos humanos e liderança empresarial.",
     "Formação técnica pautada no desenvolvimento de inteligência socioemocional, etiqueta corporativa, negociação e apresentação executiva."
