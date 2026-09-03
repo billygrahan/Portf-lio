@@ -5,19 +5,13 @@
 
     <!-- 2. Logo centralizada -->
     <div class="logo-name-container">
-        <a href="/">
-            <svg class="header-logo" viewBox="0 0 92 104" role="img" aria-label="Billy Grahan">
-                <polygon points="46,2 90,27 90,77 46,102 2,77 2,27" />
-                <text x="46" y="54" text-anchor="middle" dominant-baseline="middle">BG</text>
-            </svg>
+        <a routerLink="/" aria-label="Página inicial">
+            <app-loader-logo class="navbar-logo"></app-loader-logo>
         </a>
     </div>
 
     <!-- 3. Botão Hambúrguer (Mobile) -->
-    <button 
-        class="block lg:hidden z-10 p-2 cursor-pointer"
-        type="button"
-        (click)="toggleNavbar()">
+    <button class="block lg:hidden z-10 p-2 cursor-pointer" type="button" (click)="toggleNavbar()">
         <i class="text-2xl fa-solid fa-bars"></i>
     </button>
 
@@ -25,38 +19,28 @@
     <div class="hidden lg:block grow">
         <ul class="menu">
             @for (l of linksData; track $index) {
-                @if (l.isVisible) {
-                    <li>
-                        @if (l.isExternalLink) {
-                            <a 
-                                [href]="l.routeURLName" 
-                                target="_blank"
-                                [routerLinkActive]="['font-bold']"
-                                [routerLinkActiveOptions]="{exact: true}" 
-                                [title]="l.routeTooltipValue ?? l.routeLinkText">
-                                {{ l.routeLinkText }}
-                            </a>
-                        } @else {
-                            <a 
-                                [routerLink]="l.routeURLName" 
-                                [routerLinkActive]="['font-bold']"
-                                [routerLinkActiveOptions]="{exact: true}" 
-                                [title]="l.routeTooltipValue ?? l.routeLinkText">
-                                {{ l.routeLinkText }}
-                            </a>
-                        }
-                    </li>
+            @if (l.isVisible) {
+            <li>
+                @if (l.isExternalLink) {
+                <a [href]="l.routeURLName" target="_blank" [routerLinkActive]="['font-bold']"
+                    [routerLinkActiveOptions]="{exact: true}" [title]="l.routeTooltipValue ?? l.routeLinkText">
+                    {{ l.routeLinkText }}
+                </a>
+                } @else {
+                <a [routerLink]="l.routeURLName" [routerLinkActive]="['font-bold']"
+                    [routerLinkActiveOptions]="{exact: true}" [title]="l.routeTooltipValue ?? l.routeLinkText">
+                    {{ l.routeLinkText }}
+                </a>
                 }
+            </li>
+            }
             }
         </ul>
     </div>
 
     <!-- 5. Botão Resume (Desktop) -->
     <div class="h-full hidden lg:block">
-        <button 
-            class="general-button"
-            type="button"
-            (click)="resumeDownload()">
+        <button class="general-button" type="button" (click)="resumeDownload()">
             Resume
             <i class="fa-solid fa-download"></i>
         </button>
@@ -65,41 +49,31 @@
 </div>
 
 @if (navbarOpen) {
-    <div [@menuOpenCloseHeightAnimation] class="block lg:hidden">
-        <ul class="menu small">
-            @for (l of linksData; track $index) {
-                @if (l.isVisible) {
-                    <li>
-                        @if (l.isExternalLink) {
-                            <a 
-                                [href]="l.routeURLName" 
-                                target="_blank"
-                                [routerLinkActive]="['font-bold']"
-                                [routerLinkActiveOptions]="{exact: true}" 
-                                [title]="l.routeTooltipValue ?? l.routeLinkText">
-                                {{ l.routeLinkText }}
-                            </a>
-                        } @else {
-                            <a 
-                                [routerLink]="l.routeURLName" 
-                                [routerLinkActive]="['font-bold']"
-                                [routerLinkActiveOptions]="{exact: true}" 
-                                [title]="l.routeTooltipValue ?? l.routeLinkText">
-                                {{ l.routeLinkText }}
-                            </a>
-                        }
-                    </li>
-                }
+<div [@menuOpenCloseHeightAnimation] class="block lg:hidden">
+    <ul class="menu small">
+        @for (l of linksData; track $index) {
+        @if (l.isVisible) {
+        <li>
+            @if (l.isExternalLink) {
+            <a [href]="l.routeURLName" target="_blank" [routerLinkActive]="['font-bold']"
+                [routerLinkActiveOptions]="{exact: true}" [title]="l.routeTooltipValue ?? l.routeLinkText">
+                {{ l.routeLinkText }}
+            </a>
+            } @else {
+            <a [routerLink]="l.routeURLName" [routerLinkActive]="['font-bold']"
+                [routerLinkActiveOptions]="{exact: true}" [title]="l.routeTooltipValue ?? l.routeLinkText">
+                {{ l.routeLinkText }}
+            </a>
             }
-            <li>
-                <button 
-                    class="mx-auto general-button"
-                    type="button"
-                    (click)="resumeDownload()">
-                    Resume
-                    <i class="fa-solid fa-download"></i>
-                </button>                
-            </li>
-        </ul>
-    </div>
+        </li>
+        }
+        }
+        <li>
+            <button class="mx-auto general-button" type="button" (click)="resumeDownload()">
+                Resume
+                <i class="fa-solid fa-download"></i>
+            </button>
+        </li>
+    </ul>
+</div>
 }

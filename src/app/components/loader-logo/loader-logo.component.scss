@@ -16,6 +16,29 @@
   }
 }
 
+:host(.navbar-logo) {
+  display: block;
+  width: min(13rem, 42vw);
+  height: auto;
+  line-height: 0;
+}
+
+:host(.navbar-logo) svg {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+}
+
+:host(.navbar-logo) svg * {
+  animation: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+:host(.navbar-logo) .scan-bar {
+  opacity: 0.18 !important;
+}
+
 @keyframes animate-svg-stroke-1 {
   0% {
     stroke-dashoffset: 317.3575134277344px;
@@ -50,9 +73,9 @@
 
 .svg-elem-1 {
   -webkit-animation: animate-svg-stroke-1 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0s both,
-                       animate-svg-fill-1 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.8s both;
-          animation: animate-svg-stroke-1 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0s both,
-               animate-svg-fill-1 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.8s both;
+    animate-svg-fill-1 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.8s both;
+  animation: animate-svg-stroke-1 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0s both,
+    animate-svg-fill-1 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.8s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-2 {
@@ -101,9 +124,9 @@
 
 .svg-elem-2 {
   -webkit-animation: animate-svg-stroke-2 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.12s both,
-                       animate-svg-fill-2 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.9s both;
-          animation: animate-svg-stroke-2 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.12s both,
-               animate-svg-fill-2 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.9s both;
+    animate-svg-fill-2 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.9s both;
+  animation: animate-svg-stroke-2 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.12s both,
+    animate-svg-fill-2 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.9s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-3 {
@@ -152,9 +175,9 @@
 
 .svg-elem-3 {
   -webkit-animation: animate-svg-stroke-3 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.24s both,
-                       animate-svg-fill-3 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1s both;
-          animation: animate-svg-stroke-3 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.24s both,
-               animate-svg-fill-3 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1s both;
+    animate-svg-fill-3 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1s both;
+  animation: animate-svg-stroke-3 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.24s both,
+    animate-svg-fill-3 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-4 {
@@ -203,9 +226,9 @@
 
 .svg-elem-4 {
   -webkit-animation: animate-svg-stroke-4 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.36s both,
-                       animate-svg-fill-4 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.1s both;
-          animation: animate-svg-stroke-4 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.36s both,
-               animate-svg-fill-4 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.1s both;
+    animate-svg-fill-4 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.1s both;
+  animation: animate-svg-stroke-4 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.36s both,
+    animate-svg-fill-4 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.1s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-5 {
@@ -254,9 +277,9 @@
 
 .svg-elem-5 {
   -webkit-animation: animate-svg-stroke-5 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.48s both,
-                       animate-svg-fill-5 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.2000000000000002s both;
-          animation: animate-svg-stroke-5 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.48s both,
-               animate-svg-fill-5 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.2000000000000002s both;
+    animate-svg-fill-5 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.2000000000000002s both;
+  animation: animate-svg-stroke-5 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.48s both,
+    animate-svg-fill-5 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.2000000000000002s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-6 {
@@ -305,9 +328,9 @@
 
 .svg-elem-6 {
   -webkit-animation: animate-svg-stroke-6 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.6s both,
-                       animate-svg-fill-6 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.3s both;
-          animation: animate-svg-stroke-6 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.6s both,
-               animate-svg-fill-6 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.3s both;
+    animate-svg-fill-6 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.3s both;
+  animation: animate-svg-stroke-6 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.6s both,
+    animate-svg-fill-6 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.3s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-7 {
@@ -356,9 +379,9 @@
 
 .svg-elem-7 {
   -webkit-animation: animate-svg-stroke-7 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.72s both,
-                       animate-svg-fill-7 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.4000000000000001s both;
-          animation: animate-svg-stroke-7 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.72s both,
-               animate-svg-fill-7 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.4000000000000001s both;
+    animate-svg-fill-7 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.4000000000000001s both;
+  animation: animate-svg-stroke-7 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.72s both,
+    animate-svg-fill-7 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.4000000000000001s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-8 {
@@ -407,9 +430,9 @@
 
 .svg-elem-8 {
   -webkit-animation: animate-svg-stroke-8 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.84s both,
-                       animate-svg-fill-8 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.5s both;
-          animation: animate-svg-stroke-8 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.84s both,
-               animate-svg-fill-8 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.5s both;
+    animate-svg-fill-8 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.5s both;
+  animation: animate-svg-stroke-8 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.84s both,
+    animate-svg-fill-8 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.5s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-9 {
@@ -458,9 +481,9 @@
 
 .svg-elem-9 {
   -webkit-animation: animate-svg-stroke-9 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.96s both,
-                       animate-svg-fill-9 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.6s both;
-          animation: animate-svg-stroke-9 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.96s both,
-               animate-svg-fill-9 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.6s both;
+    animate-svg-fill-9 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.6s both;
+  animation: animate-svg-stroke-9 1s cubic-bezier(0.47, 0, 0.745, 0.715) 0.96s both,
+    animate-svg-fill-9 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.6s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-10 {
@@ -489,9 +512,9 @@
 
 .svg-elem-10 {
   -webkit-animation: animate-svg-stroke-10 1s cubic-bezier(0.47, 0, 0.745, 0.715) 1.08s both,
-                       animate-svg-fill-10 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.7000000000000002s both;
-          animation: animate-svg-stroke-10 1s cubic-bezier(0.47, 0, 0.745, 0.715) 1.08s both,
-               animate-svg-fill-10 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.7000000000000002s both;
+    animate-svg-fill-10 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.7000000000000002s both;
+  animation: animate-svg-stroke-10 1s cubic-bezier(0.47, 0, 0.745, 0.715) 1.08s both,
+    animate-svg-fill-10 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.7000000000000002s both;
 }
 
 @-webkit-keyframes animate-svg-stroke-11 {
@@ -540,7 +563,7 @@
 
 .svg-elem-11 {
   -webkit-animation: animate-svg-stroke-11 1s cubic-bezier(0.47, 0, 0.745, 0.715) 1.2s both,
-                       animate-svg-fill-11 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.8s both;
-          animation: animate-svg-stroke-11 1s cubic-bezier(0.47, 0, 0.745, 0.715) 1.2s both,
-               animate-svg-fill-11 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.8s both;
+    animate-svg-fill-11 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.8s both;
+  animation: animate-svg-stroke-11 1s cubic-bezier(0.47, 0, 0.745, 0.715) 1.2s both,
+    animate-svg-fill-11 0.7s cubic-bezier(0.23, 1, 0.32, 1) 1.8s both;
 }

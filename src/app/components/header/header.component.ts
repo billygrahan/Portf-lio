@@ -6,6 +6,7 @@ import { RoutesData } from '../../../enums/routes-data.enum';
 import { AppConfig } from '../../../enums/app-data';
 import { HttpClient } from '@angular/common/http';
 import { AssetPaths } from '../../../enums/asset-paths.enum';
+import { LoaderLogoComponent } from '../loader-logo/loader-logo.component';
 
 
 @Component({
@@ -15,6 +16,7 @@ import { AssetPaths } from '../../../enums/asset-paths.enum';
         RouterLink,
         RouterLinkActive,
         CommonModule,
+        LoaderLogoComponent,
     ],
     animations: [
         menuOpenCloseAnimation,
@@ -67,7 +69,7 @@ export class HeaderComponent {
                 console.error("Error downloading the document: ", err);
             },
         });
-    
+
     }
 
     private constructAbsolutePath(relativePath: string): string {
