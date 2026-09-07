@@ -99,12 +99,12 @@ export const PersonalProjects: ProjectSection = {
   sectionSubtitle: "🚀 Soluções inovadoras, arquiteturas modernas e sistemas de impacto real desenvolvidos de ponta a ponta.",
   entities: [
     {
-      title: "E-Commerce Centro de Artesanato de Russas",
-      coverImagePath: "assets/images/Artesanato2.png",
-      githubLink: "https://centroartesanatorussas.netlify.app/",
-      description: "🛍️ Plataforma completa de comércio eletrônico e painel administrativo integrado (backoffice) para impulsionar a inclusão digital e econômica de artesãos locais. Inclui processamento seguro de pagamentos com InfinitePay, otimização automática de imagens em CDN externa via API do Cloudinary e controle transacional de estoque em tempo real.",
-      techStack: ["Next.js 14", "React", "TypeScript", "Node.js", "MongoDB", "Cloudinary API", "InfinitePay"],
-      year: 2025
+      title: "WinToLin — Extensor de Tela Multiplataforma via Rede Local",
+      coverImagePath: "assets/projects-images/wintolin-extender.png", 
+      githubLink: "https://github.com/billygrahan/Tela_Extendida_Dotnet", 
+      description: "🖥️ Solução de engenharia de software multiplataforma em C# e .NET projetada para estender a área de trabalho de um host Windows para uma tela cliente Linux (Ubuntu) através de rede local (LAN). O sistema captura e codifica frames de imagem em tempo real no ambiente Windows utilizando APIs de baixo nível do sistema operacional, transmitindo os dados de vídeo e eventos de input de forma eficiente via sockets TCP/UDP para renderização e sincronização fluida no cliente Linux.",
+      techStack: ["C#", ".NET 10", "TCP/UDP Sockets", "Windows API", "Multithreading"],
+      year: 2026,
     },
     {
       title: "Contador de Acessos Serverless na AWS",
@@ -113,6 +113,22 @@ export const PersonalProjects: ProjectSection = {
       description: "☁️ Arquitetura de infraestrutura 100% serverless projetada para contabilizar visitas de páginas estáticas em tempo real com custo operacional mínimo. Utiliza DynamoDB com incrementos atômicos nativos para evitar condições de corrida (race conditions) e possui todo o provisionamento automatizado via Infraestrutura como Código (IaC).",
       techStack: ["AWS CDK", "TypeScript", "AWS Lambda", "Amazon DynamoDB", "Amazon S3", "Amazon API Gateway", "React 19"],
       year: 2026
+    },
+    {
+      title: "E-Commerce Centro de Artesanato de Russas",
+      coverImagePath: "assets/images/Artesanato2.png",
+      githubLink: "https://centroartesanatorussas.netlify.app/",
+      description: "🛍️ Plataforma completa de comércio eletrônico e painel administrativo integrado (backoffice) para impulsionar a inclusão digital e econômica de artesãos locais. Inclui processamento seguro de pagamentos com InfinitePay, otimização automática de imagens em CDN externa via API do Cloudinary e controle transacional de estoque em tempo real.",
+      techStack: ["Next.js 14", "React", "TypeScript", "Node.js", "MongoDB", "Cloudinary API", "InfinitePay"],
+      year: 2025
+    },
+    {
+      title: "Municipath — Otimizador de Rotas de Ativos Públicos",
+      coverImagePath: "assets/projects-images/MunicPath.png", 
+      githubLink: "https://municipathrouth.netlify.app/", 
+      description: "🏛️ Plataforma web inteligente projetada para auxiliar gestores municipais na otimização logística de rotas de manutenção de ativos urbanos (escolas, postos de saúde, praças) [2]. Resolve o clássico Problema do Caixeiro Viajante (TSP) por meio de um algoritmo de meta-heurística baseado em Seleção por Roleta, calculando trajetórias de tráfego reais via API com cache de consultas integrado [3, 4].",
+      techStack: ["Next.js 14", "TypeScript", "Tailwind CSS", "Leaflet", "OpenRouteService API"],
+      year: 2025,
     }
     // {
     //   title: "Plataforma White Label Open Banking (OSB)",
@@ -129,27 +145,6 @@ export const PersonalProjects: ProjectSection = {
 export const JobExperience: ExperienceSection = {
   experienceSectionTitle: "Experiência Profissional",
   experiences: [
-    {
-      orgName: "ED Soluções em Tecnologia da Informação",
-      orgLink: "https://iuul.com.br/",
-      orgLogoPath: "assets/images/IUUL.png",
-      positions: [
-        {
-          positionName: "Resident Software Engineer / Desenvolvedor Back-End .NET",
-          duration: "Dez 2024 - 2025",
-          location: "Remoto",
-          locationType: "Remote",
-          jobType: "Full-time",
-          workPoints: [
-            "Atuação ativa no desenvolvimento e sustentação de APIs RESTful robustas em C# dentro do ecossistema .NET Core.",
-            "Emprego sistemático de arquiteturas limpas e escaláveis como Clean Architecture e Domain-Driven Design (DDD).",
-            "Criação e otimização de endpoints de APIs seguindo boas práticas de desenvolvimento seguro e padronizado.",
-            "Desenvolvimento e execução de testes de software unitários e de integração para garantir alto nível de confiabilidade do código.",
-            "Gerenciamento de conexões seguras e otimização de consultas em múltiplos bancos de dados relacionais (SQL Server, MySQL)."
-          ]
-        }
-      ]
-    },
     {
       orgName: "UFC-Russas (Ação de Extensão TOP)",
       orgLink: "https://russas.ufc.br/",
@@ -168,6 +163,27 @@ export const JobExperience: ExperienceSection = {
             "Desenvolvimento de controle transacional e atômico de estoque no MongoDB para evitar vendas duplicadas integrado ao checkout financeiro.",
             "Integração do fluxo transacional com a API de gateway de pagamentos da InfinitePay.",
             "Aplicação prática de rituais e cerimônias ágeis como Scrum e Kanban junto à equipe de desenvolvimento."
+          ]
+        }
+      ]
+    },
+    {
+      orgName: "ED Soluções em Tecnologia da Informação",
+      orgLink: "https://iuul.com.br/",
+      orgLogoPath: "assets/images/IUUL.png",
+      positions: [
+        {
+          positionName: "Resident Software Engineer / Desenvolvedor Back-End .NET",
+          duration: "Dez 2024 - 2025",
+          location: "Remoto",
+          locationType: "Remote",
+          jobType: "Full-time",
+          workPoints: [
+            "Atuação ativa no desenvolvimento e sustentação de APIs RESTful robustas em C# dentro do ecossistema .NET Core.",
+            "Emprego sistemático de arquiteturas limpas e escaláveis como Clean Architecture e Domain-Driven Design (DDD).",
+            "Criação e otimização de endpoints de APIs seguindo boas práticas de desenvolvimento seguro e padronizado.",
+            "Desenvolvimento e execução de testes de software unitários e de integração para garantir alto nível de confiabilidade do código.",
+            "Gerenciamento de conexões seguras e otimização de consultas em múltiplos bancos de dados relacionais (SQL Server, MySQL)."
           ]
         }
       ]
@@ -200,21 +216,22 @@ export const CommunityInvolvement: ProjectSection = {
   sectionSubtitle: "🤝 Dedicação e impacto social conectando tecnologia, docência e liderança de jovens.",
   entities: [
     {
-      title: "Instrutor e Líder Voluntário de Jovens",
-      coverImagePath: "assets/projects/desbravadores.png",
-      githubLink: "https://github.com/billygrahan",
-      description: "🧗 Liderança ativa e instrução pedagógica no Clube de Desbravadores para turmas de adolescentes de 10 a 16 anos. Atuação no planejamento de cronogramas de instrução adaptados, coordenação de atividades práticas de sobrevivência ao ar livre, primeiros socorros, cidadania e fomento de inteligência socioemocional e trabalho em equipe por 3 anos consecutivos.",
-      techStack: ["Liderança", "Oratória", "Pedagogia", "Resolução de Conflitos"],
-      year: 2026
-    },
-    {
       title: "Monitor de Projeto e Análise de Algoritmos",
       coverImagePath: "assets/images/PAA.png",
       githubLink: "https://github.com/billygrahan",
       description: "🎓 Monitor voluntário de apoio didático acadêmico na Universidade Federal do Ceará (UFC). Apoio contínuo aos alunos da graduação na simplificação de tópicos complexos, incluindo análise assintótica, algoritmos gulosos, programação dinâmica e estruturas de dados avançadas.",
       techStack: ["Didática", "Algoritmos", "C++", "Estruturas de Dados"],
       year: 2025
+    },
+    {
+      title: "Instrutor e Líder Voluntário de Jovens",
+      coverImagePath: "assets/projects/desbravadores.png",
+      githubLink: "https://github.com/billygrahan",
+      description: "🧗 Liderança ativa e instrução pedagógica no Clube de Desbravadores para turmas de adolescentes de 10 a 16 anos. Atuação no planejamento de cronogramas de instrução adaptados, coordenação de atividades práticas de sobrevivência ao ar livre, primeiros socorros, cidadania e fomento de inteligência socioemocional e trabalho em equipe por 3 anos consecutivos.",
+      techStack: ["Liderança", "Oratória", "Pedagogia", "Resolução de Conflitos"],
+      year: 2021
     }
+    
   ]
 };
 
@@ -225,23 +242,23 @@ export const AchievementInvolvement: ProjectSection = {
   entities: [
     {
       title: "AWS Certified Cloud Practitioner",
-      coverImagePath: "assets/achievements/aws-ccp.png",
-      liveLink: "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      coverImagePath: "assets/achievement-images/Cloud-Practitioner.png",
+      liveLink: "https://www.credly.com/badges/056377f7-51f5-45f7-8fa8-fd702868db72/public_url",
       description: "☁️ Credencial oficial da Amazon Web Services que valida o entendimento abrangente da infraestrutura global da AWS, conceitos fundamentais de nuvem, segurança, faturamento e serviços essenciais.",
       techStack: ["AWS Cloud", "Nuvem", "Segurança", "Infraestrutura"],
       year: 2026
     },
     {
       title: "AWS re/Start Graduate Badge",
-      coverImagePath: "assets/achievements/aws-restart.png",
-      liveLink: "https://aws.amazon.com/training/restart/",
+      coverImagePath: "assets/achievement-images/Re-start.png",
+      liveLink: "https://www.credly.com/badges/2774d449-3692-4c6b-812a-b43fc6c1369b/public_url",
       description: "🎓 Selo oficial concedido pela conclusão bem-sucedida do programa intensivo de capacitação prática da AWS voltado a fundamentos de sistemas operacionais, redes, bancos de dados e serviços AWS.",
       techStack: ["Linux", "Redes", "Bancos de Dados", "AWS"],
       year: 2026
     },
     {
       title: "Certificado de Residência em Engenharia de Software .NET",
-      coverImagePath: "assets/achievements/residência-net.png",
+      coverImagePath: "assets/achievement-images/residência-net.png",
       description: "🚀 Certificado de especialização concedido pela IUUL após a conclusão do intensivo e prático Programa de Residência focado no desenvolvimento corporativo em C# e no ecossistema de microsserviços do .NET Core.",
       techStack: [".NET Core", "C#", "OOP", "APIs REST"],
       year: 2025
